@@ -1,0 +1,2 @@
+C:\Users\orlan\OneDrive\Documents\Unreal Projects\ASDrone\Intermediate\Build\Win64\UE4Editor\Development\ASDrone\Definitions.ASDrone.h
+C:\Users\orlan\OneDrive\Documents\Unreal Projects\ASDrone\Source\ASDrone\ASDrone.h

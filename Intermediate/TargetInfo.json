@@ -1,0 +1,14 @@
+{
+	"Targets": [
+		{
+			"Name": "ASDrone",
+			"Path": "C:\\Users\\orlan\\OneDrive\\Documents\\Unreal Projects\\ASDrone\\Source\\ASDrone.Target.cs",
+			"Type": "Game"
+		},
+		{
+			"Name": "ASDroneEditor",
+			"Path": "C:\\Users\\orlan\\OneDrive\\Documents\\Unreal Projects\\ASDrone\\Source\\ASDroneEditor.Target.cs",
+			"Type": "Editor"
+		}
+	]
+}
